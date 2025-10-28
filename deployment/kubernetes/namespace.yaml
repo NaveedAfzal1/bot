@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: unified-customer-bot
+  labels:
+    name: unified-customer-bot
+    app: unified-customer-bot

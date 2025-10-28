@@ -1,0 +1,76 @@
+{
+  "business_type": "service",
+  "business_name": "Home Cleaning Services",
+  "operating_hours": {
+    "monday": "08:00-18:00",
+    "tuesday": "08:00-18:00",
+    "wednesday": "08:00-18:00",
+    "thursday": "08:00-18:00",
+    "friday": "08:00-18:00",
+    "saturday": "09:00-17:00",
+    "sunday": "10:00-16:00"
+  },
+  "faq_config": {
+    "max_documents": 80,
+    "similarity_threshold": 0.8,
+    "max_citations": 2,
+    "fallback_message": "For specific service questions, I'll connect you with our service coordinator.",
+    "enable_followup_questions": true,
+    "max_context_length": 3500,
+    "rerank_results": true
+  },
+  "order_config": {
+    "menu_file": "data/clients/service-company-packages.json",
+    "business_rules": {
+      "min_order_value": 200,
+      "free_delivery_threshold": 0,
+      "tax_rate": 0.18,
+      "opening_time": "08:00",
+      "closing_time": "18:00",
+      "delivery_zones": ["Downtown", "Suburbs", "Industrial Area"],
+      "max_order_items": 10,
+      "order_timeout_minutes": 60
+    },
+    "confirmation_required": true,
+    "edit_timeout_minutes": 20,
+    "enable_modifications": true,
+    "auto_suggest_alternatives": true,
+    "require_phone_validation": true,
+    "require_address_validation": true
+  },
+  "support_config": {
+    "escalation_threshold": 0.85,
+    "satisfaction_tracking": true,
+    "complaint_categories": ["service_quality", "scheduling_issue", "staff_behavior", "billing", "damage_claim", "other"],
+    "human_handoff_enabled": true,
+    "max_conversation_turns": 15,
+    "enable_sentiment_analysis": true,
+    "auto_escalate_negative": true
+  },
+  "sheets_config": {
+    "spreadsheet_id": "service_company_sheet_id",
+    "orders_sheet": "ServiceBookings",
+    "order_items_sheet": "ServiceItems",
+    "customers_sheet": "Customers",
+    "credentials_file": "credentials.json",
+    "enable_real_time_sync": true
+  },
+  "database_config": {
+    "url": "postgresql://postgres:password@localhost:5432/unified_bot",
+    "pool_size": 8,
+    "max_overflow": 15,
+    "pool_timeout": 30,
+    "enable_logging": false
+  },
+  "webhook_config": {
+    "url": "https://api.cleaningservice.com/webhooks/bot",
+    "secret": "webhook_secret_key",
+    "events": ["booking_created", "booking_completed", "complaint_received"],
+    "timeout_seconds": 15,
+    "retry_attempts": 3
+  },
+  "tone": "professional",
+  "language": "en",
+  "escalation_threshold": 0.85,
+  "version": "1.0.0"
+}

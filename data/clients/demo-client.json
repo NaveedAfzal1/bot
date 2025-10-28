@@ -1,0 +1,69 @@
+{
+  "business_type": "restaurant",
+  "business_name": "Demo Restaurant",
+  "operating_hours": {
+    "monday": "12:00-23:30",
+    "tuesday": "12:00-23:30",
+    "wednesday": "12:00-23:30",
+    "thursday": "12:00-23:30",
+    "friday": "12:00-23:30",
+    "saturday": "12:00-23:30",
+    "sunday": "12:00-23:30"
+  },
+  "faq_config": {
+    "max_documents": 100,
+    "similarity_threshold": 0.7,
+    "max_citations": 3,
+    "fallback_message": "I don't have information about that. Let me connect you with our support team.",
+    "enable_followup_questions": true,
+    "max_context_length": 4000,
+    "rerank_results": true
+  },
+  "order_config": {
+    "menu_file": "data/clients/demo-client-menu.json",
+    "business_rules": {
+      "min_order_value": 100,
+      "free_delivery_threshold": 300,
+      "tax_rate": 0.16,
+      "opening_time": "12:00",
+      "closing_time": "23:30",
+      "delivery_zones": ["Zone A", "Zone B", "Zone C"],
+      "max_order_items": 20,
+      "order_timeout_minutes": 30
+    },
+    "confirmation_required": true,
+    "edit_timeout_minutes": 10,
+    "enable_modifications": true,
+    "auto_suggest_alternatives": true,
+    "require_phone_validation": true,
+    "require_address_validation": true
+  },
+  "support_config": {
+    "escalation_threshold": 0.8,
+    "satisfaction_tracking": true,
+    "complaint_categories": ["food_quality", "delivery_delay", "wrong_order", "billing", "other"],
+    "human_handoff_enabled": true,
+    "max_conversation_turns": 20,
+    "enable_sentiment_analysis": true,
+    "auto_escalate_negative": true
+  },
+  "sheets_config": {
+    "spreadsheet_id": "your_google_sheet_id",
+    "orders_sheet": "Orders",
+    "order_items_sheet": "OrderItems",
+    "customers_sheet": "Customers",
+    "credentials_file": "credentials.json",
+    "enable_real_time_sync": true
+  },
+  "database_config": {
+    "url": "postgresql://postgres:password@localhost:5432/unified_bot",
+    "pool_size": 10,
+    "max_overflow": 20,
+    "pool_timeout": 30,
+    "enable_logging": false
+  },
+  "tone": "friendly",
+  "language": "en",
+  "escalation_threshold": 0.8,
+  "version": "1.0.0"
+}

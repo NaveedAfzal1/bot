@@ -1,0 +1,69 @@
+{
+  "business_type": "retail",
+  "business_name": "Tech Gadgets Store",
+  "operating_hours": {
+    "monday": "09:00-21:00",
+    "tuesday": "09:00-21:00",
+    "wednesday": "09:00-21:00",
+    "thursday": "09:00-21:00",
+    "friday": "09:00-22:00",
+    "saturday": "09:00-22:00",
+    "sunday": "10:00-20:00"
+  },
+  "faq_config": {
+    "max_documents": 150,
+    "similarity_threshold": 0.75,
+    "max_citations": 5,
+    "fallback_message": "I don't have specific information about that product. Let me connect you with our product specialist.",
+    "enable_followup_questions": true,
+    "max_context_length": 5000,
+    "rerank_results": true
+  },
+  "order_config": {
+    "menu_file": "data/clients/retail-store-catalog.json",
+    "business_rules": {
+      "min_order_value": 500,
+      "free_delivery_threshold": 2000,
+      "tax_rate": 0.18,
+      "opening_time": "09:00",
+      "closing_time": "21:00",
+      "delivery_zones": ["City Center", "North Zone", "South Zone", "East Zone", "West Zone"],
+      "max_order_items": 50,
+      "order_timeout_minutes": 45
+    },
+    "confirmation_required": true,
+    "edit_timeout_minutes": 15,
+    "enable_modifications": true,
+    "auto_suggest_alternatives": true,
+    "require_phone_validation": true,
+    "require_address_validation": true
+  },
+  "support_config": {
+    "escalation_threshold": 0.75,
+    "satisfaction_tracking": true,
+    "complaint_categories": ["product_defect", "delivery_delay", "wrong_item", "billing", "warranty", "return_request", "other"],
+    "human_handoff_enabled": true,
+    "max_conversation_turns": 25,
+    "enable_sentiment_analysis": true,
+    "auto_escalate_negative": false
+  },
+  "sheets_config": {
+    "spreadsheet_id": "retail_store_sheet_id",
+    "orders_sheet": "Orders",
+    "order_items_sheet": "OrderItems", 
+    "customers_sheet": "Customers",
+    "credentials_file": "credentials.json",
+    "enable_real_time_sync": true
+  },
+  "database_config": {
+    "url": "postgresql://postgres:password@localhost:5432/unified_bot",
+    "pool_size": 15,
+    "max_overflow": 30,
+    "pool_timeout": 30,
+    "enable_logging": false
+  },
+  "tone": "professional",
+  "language": "en",
+  "escalation_threshold": 0.75,
+  "version": "1.0.0"
+}

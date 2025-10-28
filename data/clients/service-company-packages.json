@@ -1,0 +1,45 @@
+{
+  "service_packages": [
+    {
+      "id": "basic_cleaning",
+      "name": "Basic Home Cleaning",
+      "price": 2500,
+      "description": "Standard cleaning service for homes up to 1000 sq ft",
+      "duration_hours": 3,
+      "available": true,
+      "category": "residential"
+    },
+    {
+      "id": "deep_cleaning",
+      "name": "Deep Cleaning Service",
+      "price": 4500,
+      "description": "Comprehensive deep cleaning including appliances and fixtures",
+      "duration_hours": 6,
+      "available": true,
+      "category": "residential"
+    },
+    {
+      "id": "office_cleaning",
+      "name": "Office Cleaning",
+      "price": 3500,
+      "description": "Professional office cleaning service",
+      "duration_hours": 4,
+      "available": true,
+      "category": "commercial"
+    }
+  ],
+  "add_ons": [
+    {
+      "id": "carpet_cleaning",
+      "name": "Carpet Cleaning",
+      "price": 1500,
+      "description": "Professional carpet cleaning service"
+    },
+    {
+      "id": "window_cleaning",
+      "name": "Window Cleaning",
+      "price": 800,
+      "description": "Interior and exterior window cleaning"
+    }
+  ]
+}

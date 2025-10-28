@@ -1,0 +1,116 @@
+{
+  "items": [
+    {
+      "sku": "BURGER-CLASSIC",
+      "name": "Classic Burger",
+      "description": "Beef patty, lettuce, tomato, house sauce",
+      "price": 149,
+      "category": "burgers",
+      "available": true,
+      "compatible_addons": ["cheese", "bacon", "jalapeno", "extra_patty"]
+    },
+    {
+      "sku": "BURGER-CHICKEN",
+      "name": "Chicken Burger", 
+      "description": "Crispy chicken, coleslaw, mayo",
+      "price": 139,
+      "category": "burgers",
+      "available": true,
+      "compatible_addons": ["cheese", "bacon", "jalapeno", "extra_chicken"]
+    },
+    {
+      "sku": "BURGER-VEGGIE",
+      "name": "Veggie Burger",
+      "description": "Plant-based patty, fresh vegetables",
+      "price": 129,
+      "category": "burgers", 
+      "available": true,
+      "compatible_addons": ["cheese", "jalapeno", "avocado"]
+    },
+    {
+      "sku": "SIDES-FRIES",
+      "name": "Fries",
+      "description": "Crispy golden fries",
+      "price": 49,
+      "category": "sides",
+      "available": true,
+      "compatible_addons": []
+    },
+    {
+      "sku": "SIDES-ONION-RINGS",
+      "name": "Onion Rings",
+      "description": "Crispy battered onion rings",
+      "price": 59,
+      "category": "sides",
+      "available": true,
+      "compatible_addons": []
+    },
+    {
+      "sku": "DRINK-COKE",
+      "name": "Coke",
+      "description": "Coca-Cola soft drink",
+      "price": 29,
+      "category": "drinks",
+      "available": true,
+      "compatible_addons": []
+    },
+    {
+      "sku": "DRINK-SPRITE",
+      "name": "Sprite",
+      "description": "Lemon-lime soft drink",
+      "price": 29,
+      "category": "drinks",
+      "available": true,
+      "compatible_addons": []
+    },
+    {
+      "sku": "SHAKE-CHOCOLATE",
+      "name": "Chocolate Milkshake",
+      "description": "Rich chocolate milkshake",
+      "price": 79,
+      "category": "drinks",
+      "available": true,
+      "compatible_addons": []
+    }
+  ],
+  "addons": {
+    "cheese": {
+      "name": "Cheese",
+      "price": 20,
+      "available": true
+    },
+    "bacon": {
+      "name": "Bacon",
+      "price": 30,
+      "available": true
+    },
+    "jalapeno": {
+      "name": "Jalapeño",
+      "price": 15,
+      "available": true
+    },
+    "extra_patty": {
+      "name": "Extra Patty",
+      "price": 50,
+      "available": true
+    },
+    "extra_chicken": {
+      "name": "Extra Chicken",
+      "price": 40,
+      "available": true
+    },
+    "avocado": {
+      "name": "Avocado",
+      "price": 35,
+      "available": true
+    }
+  },
+  "business_rules": {
+    "min_order_value": 100,
+    "free_delivery_threshold": 300,
+    "tax_rate": 0.16,
+    "opening_time": "12:00",
+    "closing_time": "23:30"
+  },
+  "inventory": {}
+}
